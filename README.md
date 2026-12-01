@@ -4,4 +4,4 @@ Informe con evidencia de la creación de un Repositorio en GitHub con la documen
 ## Colaborador
 
 Proyecto desarrollado en equipo.
-Colaborador: Nombre de tu amigo.
+Colaborador: José Emmanuel Pachas Peña.
